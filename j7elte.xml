@@ -7,8 +7,10 @@
   <project path="device/samsung/j7elte" name="android_device_samsung_j7elte" remote="j7elte" />
   <project path="device/samsung/universal7580-common" name="android_device_samsung_universal7580-common" remote="j7elte" />
 
+  
   <project path="hardware/samsung_slsi-linaro/config" name="android_hardware_samsung_slsi-linaro_config" remote="j7elte" />
   <project path="hardware/samsung_slsi-linaro/exynos" name="android_hardware_samsung_slsi-linaro_exynos" remote="j7elte" />
+  <project path="hardware/samsung_slsi-linaro/exynos5" name="android_hardware_samsung_slsi_exynos5" remote="j7elte" />
   <project path="hardware/samsung_slsi-linaro/graphics" name="android_hardware_samsung_slsi-linaro_graphics" remote="j7elte" />
   <project path="hardware/samsung_slsi-linaro/openmax" name="android_hardware_samsung_slsi-linaro_openmax" remote="j7elte" />
   <project path="hardware/samsung" name="android_hardware_samsung" remote="j7elte" />
