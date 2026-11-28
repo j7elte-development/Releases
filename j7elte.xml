@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="j7elte" fetch="https://github.com/j7elte-development" revision="lineage-19.1" />
+
+  <project path="patches" name="j7elte_patches" remote="j7elte" />
+
+  <project path="device/samsung/j7elte" name="android_device_samsung_j7elte" remote="j7elte" />
+  <project path="device/samsung/universal7580-common" name="android_device_samsung_universal7580-common" remote="j7elte" />
+
+  <project path="hardware/samsung_slsi-linaro/config" name="android_hardware_samsung_slsi-linaro_config" remote="j7elte" />
+  <project path="hardware/samsung_slsi-linaro/exynos" name="android_hardware_samsung_slsi-linaro_exynos" remote="j7elte" />
+  <project path="hardware/samsung_slsi-linaro/graphics" name="android_hardware_samsung_slsi-linaro_graphics" remote="j7elte" />
+  <project path="hardware/samsung_slsi-linaro/openmax" name="android_hardware_samsung_slsi-linaro_openmax" remote="j7elte" />
+  <project path="hardware/samsung" name="android_hardware_samsung" remote="j7elte" />
+
+  <project path="kernel/samsung/universal7580" name="android_kernel_samsung_universal7580" remote="j7elte" />
+
+  <project path="vendor/samsung" name="proprietary_vendor_samsung" remote="j7elte" />
+</manifest>
